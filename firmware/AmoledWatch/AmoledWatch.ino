@@ -6,6 +6,10 @@
  * Smartwatch firmware for the Waveshare ESP32-S3-Touch-AMOLED-2.06 (410 x 502, CO5300).
  * Full documentation: README.md in the repository root.
  *
+ * Based on ESP32-S3-Smartwatch by JWP van Renen (@Melaja):
+ *   https://github.com/Melaja/ESP32-S3-Smartwatch
+ *   (original base firmware and hardware specs - special thanks!)
+ *
  * OPERATING MODEL:
  *   UNLOCKED = screen on, BLE, clock, all screens active.
  *   LOCKED   = screen off = DEEP SLEEP.

@@ -11,6 +11,19 @@ Custom smartwatch firmware for the **Waveshare ESP32-S3-Touch-AMOLED-2.06** boar
   <p align="center"><img src="docs/images/watch-clock.jpg" width="260"> <img src="docs/images/watch-apps.jpg" width="260"></p>
 -->
 
+## Special thanks
+
+Big thanks to **JWP van Renen ([@Melaja](https://github.com/Melaja))** and the
+[ESP32-S3-Smartwatch](https://github.com/Melaja/ESP32-S3-Smartwatch) project.
+
+- The **base of this firmware** comes from that project: the display, touch, PMU and LVGL setup, and the original UI the watch started from.
+- The **hardware specifications** and pin configuration used here are also taken from it.
+- The SquareLine Studio export in `extras/squareline-ui/` is part of that original base.
+
+This repository builds on that work with new screens, the Bluetooth remote, FIGHT mode, the rendering and power-saving changes. Please check out and star the original project.
+
+---
+
 ## Features
 
 - **Clock**: big centered HH/MM digits (New Rocker font) with day and date. The battery level is shown as a colored frame around the whole screen. Time is synced over WiFi/NTP and kept by the onboard PCF85063 RTC.
@@ -218,6 +231,7 @@ for row in q.matrix:
 
 ## Credits
 
+- [ESP32-S3-Smartwatch](https://github.com/Melaja/ESP32-S3-Smartwatch) by JWP van Renen (@Melaja): original base firmware and hardware specs
 - [LVGL](https://lvgl.io/): graphics library
 - [GFX Library for Arduino](https://github.com/moononournation/Arduino_GFX): display driver
 - [XPowersLib](https://github.com/lewisxhe/XPowersLib): PMU driver
