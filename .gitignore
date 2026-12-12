@@ -1,0 +1,18 @@
+# Private credentials (copy wifi_config.example.h -> wifi_config.h)
+wifi_config.h
+
+# Build output
+build/
+*.bin
+*.elf
+*.map
+.pio/
+
+# Editors / OS
+.vscode/
+.idea/
+*.backup
+*.bak
+*~
+.DS_Store
+Thumbs.db
